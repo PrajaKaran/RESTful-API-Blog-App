@@ -1,0 +1,4 @@
+node_modules/
+blog.sqlite
+.env
+.DS_Store
